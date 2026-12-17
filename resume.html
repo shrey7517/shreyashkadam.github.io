@@ -7,25 +7,32 @@
   <title>Resume | Shreyash Kadam</title>
 
   <meta name="description"
-        content="Download or view the resume of Shreyash Kadam – Electronics & Telecommunication Engineer.">
+        content="Download or view the resume of Shreyash Kadam – Electronics &amp; Telecommunication Engineer (B.Tech, 2027).">
 
-  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/main.css?v=1.2">
 </head>
 
 <body>
 
   <!-- ================= NAVBAR ================= -->
-  <nav class="navbar">
+  <nav class="navbar" aria-label="Primary">
     <div class="nav-container">
-      <div class="logo">SK</div>
+      <a href="index.html" class="logo">SK</a>
 
-      <div class="nav-links">
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-links" id="navLinks">
         <a href="index.html">Home</a>
         <a href="about.html">About</a>
         <a href="projects.html">Projects</a>
         <a href="why-hire-me.html">Why Hire Me</a>
         <a href="resume.html" class="active">Resume</a>
         <a href="contact.html">Contact</a>
+        <a class="github-btn-mobile" href="https://github.com/shrey7517" target="_blank" rel="noopener">GitHub</a>
       </div>
 
       <a class="github-btn"
@@ -36,59 +43,103 @@
     </div>
   </nav>
 
-  <!-- ================= RESUME SECTION ================= -->
-  <section class="hero section-animate"
-           style="padding-top:4rem; text-align:center;">
+  <main>
+    <!-- ================= RESUME SECTION ================= -->
+    <section class="hero compact section-animate"
+             style="text-align:center; justify-content:center;">
 
-    <div class="hero-text stagger">
-      <h1>My <span>Resume</span></h1>
+      <div class="hero-text stagger">
+        <span class="eyebrow">Curriculum Vitae</span>
+        <h1>My <span>Resume</span></h1>
 
-      <p>
-        View or download my resume highlighting my academic background,
-        technical skills, and engineering projects.
-      </p>
+        <p style="margin: 0 auto 1.25rem;">
+          View or download my updated resume highlighting my education,
+          research work, certifications, technical skills, and engineering
+          projects.
+        </p>
 
-      <!-- Buttons -->
-      <div class="btn-group"
-           style="justify-content:center; margin-top:2rem;">
+        <div class="btn-group" style="justify-content:center; margin-top:1.75rem;">
+          <a href="resume/Shreyash_Kadam_Resume.pdf" class="btn primary" download>
+            &#11015; Download Resume
+          </a>
+          <button id="viewResumeBtn" class="btn secondary" type="button">
+            &#128065; View Resume
+          </button>
+        </div>
+      </div>
+    </section>
 
-        <!-- DOWNLOAD -->
-        <a href="resume/Shreyash_Kadam.pdf"
-           class="btn primary"
-           download>
-          ⬇ Download Resume
-        </a>
+    <!-- ================= CV OVERVIEW ================= -->
+    <section class="details-section section-animate">
+      <div class="info-grid">
+        <div class="info-card">
+          <h3>Education</h3>
+          <ul>
+            <li><strong>B.Tech, Electronics &amp; Telecommunication Engineering</strong> — PCCOE, Pune (Autonomous Institute, SPPU), 2023–2027 | CGPA: 6.54 / 10 (up to 6th semester)</li>
+            <li><strong>Maharashtra HSC</strong> — G.D. Sawant Junior College, Nashik (2023)</li>
+            <li><strong>Maharashtra SSC</strong> — Shree Swaminarayan School, Nashik (2021)</li>
+          </ul>
+        </div>
 
-        <!-- VIEW -->
-        <a href="resume/Shreyash_Kadam.pdf"
-           target="_blank"
-           class="btn primary">
-          👁 View Resume
-        </a>
+        <div class="info-card">
+          <h3>Certifications</h3>
+          <ul>
+            <li>MathWorks Onramps: MATLAB, Simulink (2024)</li>
+            <li>Control Design with Simulink, Stateflow, Simulink Fundamentals (2025)</li>
+            <li>Linux Foundation Certification (2025)</li>
+            <li>Simscape (2026)</li>
+            <li>Multibody Simulation</li>
+          </ul>
+        </div>
 
+        <div class="info-card">
+          <h3>Research Work</h3>
+          <ul>
+            <li>FRIDAY: A Local-First Voice-Driven Generative AI Desktop Assistant with Grounded Actions and Emotion-Aware Interaction</li>
+            <li>AgriEye: Autonomous Active-Perception Agricultural Drone for Intelligent Crop Inspection</li>
+            <li>EST: A Secure, AI-Evaluated Cloud Platform for Entrepreneurship Skill Assessment (IEEE-style paper)</li>
+            <li>Embedded Audio Classification on an STM32 Microcontroller Using a TinyML Workflow</li>
+            <li>Dual-Mode Propulsion Quadcopter Simulation with Keypad Control on MATLAB</li>
+          </ul>
+        </div>
+
+        <div class="info-card">
+          <h3>Technical Skills</h3>
+          <ul>
+            <li><strong>Programming:</strong> Python, C, Embedded C, SQL (SQLite)</li>
+            <li><strong>ADAS &amp; Control:</strong> Sensor Fusion (LiDAR-Camera), Tracking, TTC, ACC, AEB, SIL Testing, CARLA, MATLAB, Simulink, Stateflow, Simscape, PID/PI, CoppeliaSim</li>
+            <li><strong>AI &amp; Vision:</strong> PyTorch, TensorFlow, OpenCV, YOLOv8, Open3D, ONNX Runtime, Generative AI, LLMs (Ollama), GANs, Diffusion Models, STT/TTS</li>
+            <li><strong>Embedded &amp; Backend:</strong> Arduino, ESP32-CAM, Raspberry Pi, STM32, TinyML, FastAPI, REST APIs, Firebase, React, Vercel, Linux, Git, GitHub, Colab</li>
+            <li><strong>Languages:</strong> English, Marathi, Hindi, German (Basic)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>&copy; 2026 Shreyash Kadam &bull; Pune, Maharashtra, India</span>
+      <div class="footer-links">
+        <a href="mailto:shreyash.kadam23@pccoepune.org">shreyash.kadam23@pccoepune.org</a>
+        <a href="https://www.linkedin.com/in/shreyash-kadam-324811313" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/shrey7517" target="_blank" rel="noopener">GitHub</a>
       </div>
     </div>
-  </section>
+  </footer>
 
-  <!-- ================= SCRIPTS ================= -->
-  <script>
-    /* Scroll animations */
-    const animatedSections = document.querySelectorAll(
-      ".section-animate, .animate-left, .animate-right, .stagger"
-    );
+  <!-- ================= RESUME MODAL ================= -->
+  <div id="resumeModal" class="resume-modal" role="dialog" aria-modal="true" aria-labelledby="resumeModalTitle">
+    <div class="resume-modal-content">
+      <div style="display: flex; justify-content: space-between; align-items: center; padding: 1rem 1.5rem; border-bottom: 1px solid rgba(0,0,0,0.08); background: #fff;">
+        <h3 id="resumeModalTitle" style="font-family: 'Playfair Display', serif; font-size: 1.2rem; font-weight: 600; color: var(--gold);">Resume Preview</h3>
+        <button id="closeResumeBtn" type="button" aria-label="Close Resume Preview" style="background: none; border: none; font-size: 1.8rem; cursor: pointer; color: var(--text-dark); display: flex; align-items: center; justify-content: center; width: 32px; height: 32px; line-height: 1;">&times;</button>
+      </div>
+      <iframe src="resume/Shreyash_Kadam_Resume.pdf" title="Shreyash Kadam Resume PDF" style="width: 100%; height: calc(100% - 58px); border: none;"></iframe>
+    </div>
+  </div>
 
-    function animateOnScroll() {
-      const triggerPoint = window.innerHeight * 0.85;
-      animatedSections.forEach(section => {
-        if (section.getBoundingClientRect().top < triggerPoint) {
-          section.classList.add("active");
-        }
-      });
-    }
-
-    window.addEventListener("scroll", animateOnScroll);
-    window.addEventListener("load", animateOnScroll);
-  </script>
+  <script src="assets/js/main.js"></script>
 
 </body>
 </html>

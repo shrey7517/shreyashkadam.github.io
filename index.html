@@ -4,84 +4,110 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 
-  <title>Shreyash Kadam | Electronics & Telecommunication Engineer</title>
+  <title>Shreyash Kadam | Electronics &amp; Telecommunication Engineer</title>
 
-  <meta name="description" content="Portfolio of SK, Electronics & Telecommunication Engineer specializing in hardware systems, simulations, and intelligent engineering solutions.">
+  <meta name="description" content="Portfolio of Shreyash Kadam, final-year Electronics &amp; Telecommunication Engineering student (B.Tech, 2027) specializing in ADAS, embedded systems, computer vision, and applied AI.">
 
-  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/main.css?v=1.2">
 </head>
 
 <body>
 
   <!-- ================= NAVBAR ================= -->
-  <nav class="navbar">
+  <nav class="navbar" aria-label="Primary">
     <div class="nav-container">
-      <div class="logo">SK</div>
+      <a href="index.html" class="logo">SK</a>
 
-      <div class="nav-links">
-        <a href="index.html">Home</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="index.html" class="active">Home</a>
         <a href="about.html">About</a>
         <a href="projects.html">Projects</a>
         <a href="why-hire-me.html">Why Hire Me</a>
         <a href="resume.html">Resume</a>
         <a href="contact.html">Contact</a>
+        <a class="github-btn-mobile" href="https://github.com/shrey7517" target="_blank" rel="noopener">GitHub</a>
       </div>
 
-      <a class="github-btn" href="https://github.com/shrey7517" target="_blank">GitHub</a>
+      <a class="github-btn" href="https://github.com/shrey7517" target="_blank" rel="noopener">GitHub</a>
     </div>
   </nav>
 
-  <!-- ================= HERO SECTION ================= -->
-  <section class="hero section-animate">
+  <main>
+    <!-- ================= HERO SECTION ================= -->
+    <section class="hero section-animate">
+      <div class="hero-text stagger">
+        <span class="eyebrow">ADAS &bull; Embedded Systems &bull; Computer Vision &bull; Applied AI</span>
+        <h1><span>Shreyash</span> Kadam</h1>
+        <h2>Final-Year Electronics &amp; Telecommunication Engineering Student (B.Tech, 2027)</h2>
 
-  <div class="hero-text stagger">
-    <h1><span>Shreyash</span> Kadam</h1>
-    <h2>Electronics & Telecommunication Engineer</h2>
+        <p>
+          Seeking a Graduate Engineer Trainee / Associate Engineer role in ADAS,
+          embedded systems, computer vision, and applied AI. Built LiDAR-camera
+          sensor fusion with YOLOv8, PI-based ACC and AEB validated by SIL testing
+          in CARLA, and edge-optimized AI systems using ONNX Runtime—proficient in
+          Python, PyTorch, MATLAB, Simulink, and Stateflow.
+        </p>
 
-    <p>
-      I design intelligent systems by combining electronics, simulation,
-      and software. My work focuses on embedded systems, control engineering,
-      and practical problem-solving through technology.
-    </p>
+        <div class="btn-group">
+          <a href="projects.html" class="btn primary">
+            View Projects
+          </a>
+          <a href="resume/Shreyash_Kadam_Resume.pdf" class="btn secondary" download>
+            Download Resume
+          </a>
+        </div>
+      </div>
 
-    <div class="btn-group">
-   <a href="projects.html" class="btn primary">
-  View Projects
-</a>
+      <div class="hero-img animate-right">
+        <img src="assets/images/profile.jpg" alt="Shreyash Kadam">
+      </div>
+    </section>
 
-      <a href="resume/Shreyash_Kadam.pdf"
-         class="btn primary"
-         download>
-        Download Resume
-      </a>
+    <!-- ================= KEY HIGHLIGHTS ================= -->
+    <section class="highlights-strip section-animate">
+      <div class="highlights-grid">
+        <div class="highlight-item">
+          <div class="label">ADAS &amp; CARLA SIL</div>
+          <div class="value">+15% Fusion Gain</div>
+          <div class="desc">&plusmn;5–10 cm tolerance, &lt;150 ms AEB trigger, 11–12 m stop @ 40 km/h</div>
+        </div>
+        <div class="highlight-item">
+          <div class="label">AgriEye Edge AI</div>
+          <div class="value">22&times; Faster INT8</div>
+          <div class="desc">MobileNetV4 compressed 111.7 &rarr; 9.3 MB (10.0 ms CPU / 83.0% field acc)</div>
+        </div>
+        <div class="highlight-item">
+          <div class="label">FRIDAY Local AI</div>
+          <div class="value">13,156 Tests</div>
+          <div class="desc">Apple M2 (8 GB) on-device LLM, &lt;0.3 s FTS5 search, 0.61 MB mood CNN</div>
+        </div>
+        <div class="highlight-item">
+          <div class="label">Leadership</div>
+          <div class="value">President, IEN-IIC</div>
+          <div class="desc">PCCOE Innovation Ambassador (2025–Present) &bull; SIH, Avishkar &amp; MUN</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>&copy; 2026 Shreyash Kadam &bull; Pune, Maharashtra, India</span>
+      <div class="footer-links">
+        <a href="mailto:shreyash.kadam23@pccoepune.org">shreyash.kadam23@pccoepune.org</a>
+        <a href="https://www.linkedin.com/in/shreyash-kadam-324811313" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/shrey7517" target="_blank" rel="noopener">GitHub</a>
+      </div>
     </div>
-  </div>
+  </footer>
 
-  <div class="hero-img animate-right">
-    <img src="assets/images/profile.jpg" alt="Shreyash Kadam">
-  </div>
-
-</section>
-
-<script>
-  const animatedSections = document.querySelectorAll(
-    ".section-animate, .animate-left, .animate-right, .stagger"
-  );
-
-  function animateOnScroll() {
-    const triggerPoint = window.innerHeight * 0.85;
-
-    animatedSections.forEach(section => {
-      const top = section.getBoundingClientRect().top;
-      if (top < triggerPoint) {
-        section.classList.add("active");
-      }
-    });
-  }
-
-  window.addEventListener("scroll", animateOnScroll);
-  window.addEventListener("load", animateOnScroll);
-</script>
+  <script src="assets/js/main.js"></script>
 
 </body>
 </html>

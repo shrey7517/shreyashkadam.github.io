@@ -6,98 +6,123 @@
 
   <title>Why Hire Me | Shreyash Kadam</title>
 
-  <meta name="description" content="Why you should hire SK – combining system-level engineering, embedded systems, simulations, and leadership skills for real-world problem solving.">
+  <meta name="description" content="Why hire Shreyash Kadam – combining ADAS sensor fusion, edge AI, embedded systems, MATLAB/Simulink control, and technical leadership.">
 
-  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/main.css?v=1.2">
 </head>
 
 <body>
 
   <!-- ================= NAVBAR ================= -->
-  <nav class="navbar">
+  <nav class="navbar" aria-label="Primary">
     <div class="nav-container">
-      <div class="logo"> SK </div>
+      <a href="index.html" class="logo">SK</a>
 
-      <div class="nav-links">
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-links" id="navLinks">
         <a href="index.html">Home</a>
         <a href="about.html">About</a>
         <a href="projects.html">Projects</a>
-        <a href="why-hire-me.html">Why Hire Me</a>
+        <a href="why-hire-me.html" class="active">Why Hire Me</a>
         <a href="resume.html">Resume</a>
         <a href="contact.html">Contact</a>
+        <a class="github-btn-mobile" href="https://github.com/shrey7517" target="_blank" rel="noopener">GitHub</a>
       </div>
 
-      <a class="github-btn" href="https://github.com/shrey7517" target="_blank">GitHub</a>
+      <a class="github-btn" href="https://github.com/shrey7517" target="_blank" rel="noopener">GitHub</a>
     </div>
   </nav>
 
-  <!-- ================= WHY HIRE ME SECTION ================= -->
-  <section class="hero" style="padding-top:4rem;">
+  <main>
+    <!-- ================= WHY HIRE ME SECTION ================= -->
+    <section class="hero compact section-animate">
+      <div class="hero-text stagger">
+        <span class="eyebrow">Graduate Engineer Trainee / Associate Engineer</span>
+        <h1>Why <span>Hire Me?</span></h1>
 
-    <div class="hero-text">
-      <h1>Why <span>Hire Me?</span></h1>
+        <p>
+          I bring a systems-oriented engineering mindset that bridges perception
+          AI, control simulation, and embedded hardware. My work spans
+          LiDAR-camera sensor fusion with YOLOv8, PI-based ACC/AEB validated via
+          SIL testing in CARLA, edge-optimized ONNX Runtime inference, and
+          local-first voice AI systems.
+        </p>
 
-      <p>
-        I bring a systems-oriented engineering mindse, combining hardware, software,
-        and simulation to solve complex real-world problems. My projects demonstrate
-        practical application of embedded systems, IoT prototypes, MATLAB simulations,
-        and control systems.
-      </p>
+        <p>
+          In leadership and technical community roles, I serve as
+          <strong>President of IEN-IIC PCCOE</strong> (Innovation and
+          Entrepreneurship Cell) and as an <strong>Innovation Ambassador</strong>
+          at the Institution&apos;s Innovation Council (2025 – Present). I have
+          competed in the Smart India Hackathon (2024 – 2025), Avishkar
+          (2024 – 2025), and Model United Nations (2025), and am a former member
+          of NSS-PCCOE and ISR-PCCOE.
+        </p>
+      </div>
 
-      <p>
-        Beyond technical skills, I have leadership experience as Secretary of the
-        IEN-IIC Innovation Cell and active member of NSS, where I collaborated on
-        innovation-driven projects and social initiatives.
-      </p>
+      <div class="hero-img animate-right">
+        <img src="assets/images/profile.jpg" alt="Shreyash Kadam">
+      </div>
+    </section>
 
-      <p>
-        I am disciplined and calm under pressure, capable of handling multiple
-        complex tasks, from designing prototypes to optimizing simulations and
-        documenting solutions effectively.
-      </p>
+    <section class="details-section section-animate">
+      <div class="info-grid">
+        <div class="info-card">
+          <h3>ADAS &amp; Control Engineering</h3>
+          <p>
+            Sensor fusion (LiDAR-Camera), object detection &amp; tracking,
+            Time-to-Collision (TTC), ACC, AEB, Software-in-the-Loop (SIL)
+            testing in CARLA, MATLAB, Simulink, Stateflow, Simscape, and
+            Multibody Simulation.
+          </p>
+        </div>
 
-      <p>
-        By hiring me, you gain a candidate who is:
-      </p>
+        <div class="info-card">
+          <h3>Computer Vision &amp; Edge AI</h3>
+          <p>
+            PyTorch, TensorFlow, OpenCV, YOLOv8, Open3D, ONNX Runtime INT8
+            quantization &amp; distillation, local LLMs (Ollama), speech
+            recognition (faster-whisper, Silero VAD), and neural TTS (Kokoro).
+          </p>
+        </div>
 
-      <ul>
-        <li>Strong in embedded and hardware-software integration</li>
-        <li>Skilled in MATLAB & Simulink simulation for predictive analysis</li>
-        <li>Able to document and deploy practical engineering solutions</li>
-        <li>Proactive, disciplined, and solution-oriented</li>
-      </ul>
+        <div class="info-card">
+          <h3>Embedded Systems &amp; IoT</h3>
+          <p>
+            Python, C, Embedded C, SQL (SQLite), STM32, TinyML audio workflows,
+            ESP32-CAM, Raspberry Pi, Arduino hardware prototyping, sensors, and
+            real-time systems.
+          </p>
+        </div>
 
-      <p>
-        I aim to contribute to impactful projects where engineering innovation
-        meets real-world problem solving.
-      </p>
+        <div class="info-card">
+          <h3>Backend, Cloud &amp; Tooling</h3>
+          <p>
+            FastAPI, REST APIs, Firebase, Supabase PostgreSQL RLS, React,
+            Vercel, Linux (Linux Foundation Certified), Git, GitHub, and Google
+            Colab.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>&copy; 2026 Shreyash Kadam &bull; Pune, Maharashtra, India</span>
+      <div class="footer-links">
+        <a href="mailto:shreyash.kadam23@pccoepune.org">shreyash.kadam23@pccoepune.org</a>
+        <a href="https://www.linkedin.com/in/shreyash-kadam-324811313" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/shrey7517" target="_blank" rel="noopener">GitHub</a>
+      </div>
     </div>
+  </footer>
 
-    <div class="hero-img">
-      <img src="assets/images/profile.jpg" alt="Shreyash Kadam">
-    </div>
-
-  </section>
-<script>
-  const animatedSections = document.querySelectorAll(
-    ".section-animate, .animate-left, .animate-right, .stagger"
-  );
-
-  function animateOnScroll() {
-    const triggerPoint = window.innerHeight * 0.85;
-
-    animatedSections.forEach(section => {
-      const top = section.getBoundingClientRect().top;
-      if (top < triggerPoint) {
-        section.classList.add("active");
-      }
-    });
-  }
-
-  window.addEventListener("scroll", animateOnScroll);
-  window.addEventListener("load", animateOnScroll);
-</script>
+  <script src="assets/js/main.js"></script>
 
 </body>
 </html>
-

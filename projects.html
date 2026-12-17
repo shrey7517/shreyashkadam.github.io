@@ -6,140 +6,230 @@
 
   <title>Projects | Shreyash Kadam</title>
 
-  <meta name="description" content="Engineering projects by Shreyash Kadam across hardware systems and simulation-based design.">
+  <meta name="description" content="Engineering projects by Shreyash Kadam across ADAS sensor fusion, AgriEye drone AI, FRIDAY local assistant, EST platform, embedded hardware, and MATLAB/Simulink simulation.">
 
-  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/main.css?v=1.2">
 </head>
 
 <body>
 
   <!-- ================= NAVBAR ================= -->
-  <nav class="navbar">
+  <nav class="navbar" aria-label="Primary">
     <div class="nav-container">
-      <div class="logo">SK</div>
+      <a href="index.html" class="logo">SK</a>
 
-      <div class="nav-links">
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-links" id="navLinks">
         <a href="index.html">Home</a>
         <a href="about.html">About</a>
         <a href="projects.html" class="active">Projects</a>
         <a href="why-hire-me.html">Why Hire Me</a>
         <a href="resume.html">Resume</a>
         <a href="contact.html">Contact</a>
+        <a class="github-btn-mobile" href="https://github.com/shrey7517" target="_blank" rel="noopener">GitHub</a>
       </div>
 
-      <a class="github-btn" href="https://github.com/shrey7517" target="_blank">GitHub</a>
+      <a class="github-btn" href="https://github.com/shrey7517" target="_blank" rel="noopener">GitHub</a>
     </div>
   </nav>
 
-  <!-- ================= PROJECTS HEADER ================= -->
-  <section class="hero section-animate" style="padding-top:4rem;">
-    <div class="hero-text stagger">
-      <h1>My <span>Projects</span></h1>
-      <p>
-        A curated selection of projects demonstrating my work in embedded systems,
-        hardware prototyping, and simulation-based engineering.
-      </p>
-    </div>
-  </section>
-
-  <!-- ================= PROJECTS LIST ================= -->
-  <section class="projects-section">
-
-    <!-- Project 1 -->
-    <div class="project-card animate-left">
-      <div class="project-info">
-        <h3>Motion Detection System in Darkness</h3>
+  <main>
+    <!-- ================= PROJECTS HEADER ================= -->
+    <section class="hero compact section-animate">
+      <div class="hero-text stagger">
+        <span class="eyebrow">Engineering &amp; Research Portfolio</span>
+        <h1>My <span>Projects</span></h1>
         <p>
-          An Arduino-based motion detection system designed to operate in low-light
-          conditions using sensors and alert mechanisms. Focused on reliability,
-          power efficiency, and real-time response.
+          Selected systems across ADAS perception and CARLA SIL testing,
+          active-perception agricultural drones, local-first voice AI,
+          cloud assessment architectures, embedded TinyML hardware, and
+          MATLAB/Simulink simulations.
         </p>
-        <div class="tech-stack">
-          Arduino · Sensors · Embedded C
-        </div>
       </div>
+    </section>
 
-      <div class="project-media">
-        <img src="assets/images/project1.jpg" alt="Motion Detection System">
+    <!-- ================= PROJECTS LIST ================= -->
+    <section class="projects-section">
+
+      <!-- Project 1: ADAS -->
+      <article class="project-card animate-left">
+        <div class="project-info">
+          <span class="project-meta">Academic Project &bull; Industry Input: MathWorks</span>
+          <h3>Integrated LiDAR-Vision ADAS for Intelligent Speed and Collision Control</h3>
+          <ul class="project-highlights">
+            <li>Fused YOLOv8 camera detections with 3D LiDAR point-cloud data, improving obstacle detection accuracy by <strong>+15%</strong> over single-sensor baselines.</li>
+            <li>Achieved <strong>&plusmn;5–10 cm</strong> distance tolerance and <strong>~91%</strong> tracking accuracy at <strong>30–35 ms</strong> latency with a <strong>2.5 s</strong> Time-to-Collision (TTC) safety threshold.</li>
+            <li>Implemented ACC and AEB with a custom PI-based arbitration system (20–80 km/h); CARLA SIL testing gave <strong>&lt;150 ms</strong> AEB activation and an <strong>11–12 m</strong> stopping distance from 40 km/h.</li>
+          </ul>
+          <div class="tech-stack">
+            YOLOv8 &middot; LiDAR-Camera Fusion &middot; Open3D &middot; CARLA SIL &middot; PI Control &middot; MATLAB / Simulink
+          </div>
+        </div>
+
+        <div class="project-media">
+          <img src="assets/images/project-adas.svg" class="diagram-img" alt="Integrated LiDAR-Vision ADAS closed-loop CARLA SIL pipeline diagram">
+        </div>
+      </article>
+
+      <!-- Project 2: AgriEye -->
+      <article class="project-card animate-right">
+        <div class="project-info">
+          <span class="project-meta">Mini Project &bull; Applied AIML (BET27PC05)</span>
+          <h3>AgriEye: Active-Perception Agricultural Drone (Cloud AI and IoT)</h3>
+          <ul class="project-highlights">
+            <li>Built a FastAPI cloud server ingesting images from a drone, ESP32-CAM, Raspberry Pi, or phone to decide whether to <strong>accept, re-inspect, escalate, or discard</strong>, fusing detections across a <strong>5 m &times; 5 m</strong> UTM grid.</li>
+            <li>Trained ConvNeXt-Tiny on <strong>29,541</strong> images (9 symptom groups, 95 disease labels): <strong>83.0%</strong> accuracy and <strong>0.820</strong> macro-F1 on a 2,182-image field-only test set, with temperature scaling cutting ECE from 0.134 to <strong>0.030</strong>.</li>
+            <li>Distilled and quantized to MobileNetV4 INT8 ONNX: model size reduced from <strong>111.7 MB &rarr; 9.3 MB</strong> and CPU inference from <strong>222.8 ms &rarr; 10.0 ms</strong> per image (<strong>22&times; faster</strong>).</li>
+          </ul>
+          <div class="tech-stack">
+            FastAPI &middot; PyTorch &middot; ConvNeXt-Tiny &middot; MobileNetV4 INT8 ONNX &middot; ESP32-CAM &middot; Raspberry Pi
+          </div>
+        </div>
+
+        <div class="project-media">
+          <img src="assets/images/project-agrieye.svg" class="diagram-img" alt="AgriEye phone interface, MobileNetV4 INT8 distillation, and 5m UTM field map">
+        </div>
+      </article>
+
+      <!-- Project 3: FRIDAY -->
+      <article class="project-card animate-left">
+        <div class="project-info">
+          <span class="project-meta">Generative AI Capstone &bull; Dept. of CSE (AI &amp; ML)</span>
+          <h3>FRIDAY: Local-First Voice-Driven Generative AI Desktop Assistant</h3>
+          <ul class="project-highlights">
+            <li>Built a fully on-device macOS assistant on Apple M2 (8 GB) with zero cloud dependency, combining Ollama (Qwen3), faster-whisper + Silero VAD, Kokoro TTS, 217 registered tools, and an action-claim guard.</li>
+            <li>Cut file-content search latency from <strong>7.94 s &rarr; &lt;0.3 s</strong> via SQLite FTS5 + Spotlight indexing and reduced unmatched-action LLM calls from <strong>up to 4 &rarr; 1</strong> (0 when cached).</li>
+            <li>Trained a <strong>0.61 MB</strong> INT8 ONNX FER-2013 emotion CNN achieving <strong>65.7%</strong> accuracy and <strong>0.624</strong> macro-F1 (vs 52.5% / 0.431 reference) with 4-language mood support; verified by <strong>13,156</strong> passing tests.</li>
+          </ul>
+          <div class="tech-stack">
+            Ollama (Qwen3) &middot; faster-whisper &middot; Silero VAD &middot; Kokoro TTS &middot; SQLite FTS5 &middot; ONNX Runtime
+          </div>
+        </div>
+
+        <div class="project-media">
+          <img src="assets/images/project-friday.svg" class="diagram-img" alt="FRIDAY macOS standby holographic orb interface and on-device metrics">
+        </div>
+      </article>
+
+      <!-- Project 4: EST -->
+      <article class="project-card animate-right">
+        <div class="project-info">
+          <span class="project-meta">Academic Project &amp; IEEE-Style Paper &bull; Dept. of E&amp;TC, PCCOE</span>
+          <h3>EST: Web-Based Entrepreneur Skill Assessment Platform</h3>
+          <ul class="project-highlights">
+            <li>Developed an EntreComp-aligned psychometric assessment platform (Sentence Completion, Paired Comparison, TAT Image Imagination, &ldquo;Who Am I?&rdquo; Essay) using React, Vercel serverless microservices, Firebase Auth, and Cloud Firestore.</li>
+            <li>Architected the 4-tier cloud evaluation study integrating an async FastAPI microservice, Supabase PostgreSQL Row-Level Security (RLS), DeepSeek-V3 narrative rubric scoring, and multimodal anti-cheat proctoring.</li>
+            <li>Also investigated embedded audio classification on an STM32 microcontroller using a quantized TinyML workflow.</li>
+          </ul>
+          <div class="tech-stack">
+            React &middot; Vercel &middot; Firebase &middot; FastAPI &middot; Supabase RLS &middot; DeepSeek LLM &middot; STM32 TinyML
+          </div>
+        </div>
+
+        <div class="project-media">
+          <img src="assets/images/project-est.svg" class="diagram-img" alt="EST 4-tier cloud architecture and EntreComp psychometric mapping">
+        </div>
+      </article>
+
+      <!-- Project 5: Quadcopter (drone_project.jpg) -->
+      <article class="project-card animate-left">
+        <div class="project-info">
+          <span class="project-meta">Control Systems Simulation &bull; MATLAB / Simulink</span>
+          <h3>Dual-Mode Propulsion Quadcopter Simulation</h3>
+          <p>
+            A MATLAB/Simulink simulation with keypad control studying dual-mode
+            quadcopter propulsion behavior, multi-axis stabilization, and control
+            response using control-system principles.
+          </p>
+          <div class="tech-stack">
+            MATLAB &middot; Simulink &middot; Control Systems &middot; Simulation
+          </div>
+        </div>
+
+        <div class="project-media">
+          <img src="assets/images/drone_project.jpg" alt="Dual-Mode Propulsion Quadcopter Simulation">
+        </div>
+      </article>
+
+      <!-- Project 6: Satellite (project3.jpg) -->
+      <article class="project-card animate-right">
+        <div class="project-info">
+          <span class="project-meta">Communication Systems Simulation &bull; MATLAB / Simulink</span>
+          <h3>Satellite Communication System Simulation</h3>
+          <p>
+            MATLAB/Simulink-based simulation analyzing satellite communication
+            behavior, signal disturbances, and overall link performance.
+          </p>
+          <div class="tech-stack">
+            MATLAB &middot; Simulink &middot; Communication Systems
+          </div>
+        </div>
+
+        <div class="project-media">
+          <img src="assets/images/project3.jpg" alt="Satellite Communication System Simulation">
+        </div>
+      </article>
+
+      <!-- Project 7: Motion Detection (project1.jpg) -->
+      <article class="project-card animate-left">
+        <div class="project-info">
+          <span class="project-meta">Embedded Hardware &bull; Arduino</span>
+          <h3>Motion Detection System in Darkness</h3>
+          <p>
+            An Arduino-based motion detection system designed to operate in
+            low-light conditions using sensors and alert mechanisms. Focused on
+            reliability, power efficiency, and real-time response.
+          </p>
+          <div class="tech-stack">
+            Arduino &middot; Sensors &middot; Embedded C
+          </div>
+        </div>
+
+        <div class="project-media">
+          <img src="assets/images/project1.jpg" alt="Motion Detection System in Darkness">
+        </div>
+      </article>
+
+      <!-- Project 8: Clap Control (project2.jpg) -->
+      <article class="project-card animate-right">
+        <div class="project-info">
+          <span class="project-meta">Embedded Hardware &bull; Arduino</span>
+          <h3>Clap-Controlled Light &amp; Fan System</h3>
+          <p>
+            An automated appliance control system using sound input. Implemented
+            signal conditioning and relay-based switching for safe and stable
+            operation.
+          </p>
+          <div class="tech-stack">
+            Arduino &middot; Relay Module &middot; Signal Processing
+          </div>
+        </div>
+
+        <div class="project-media">
+          <img src="assets/images/project2.jpg" alt="Clap-Controlled Light and Fan System">
+        </div>
+      </article>
+
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>&copy; 2026 Shreyash Kadam &bull; Pune, Maharashtra, India</span>
+      <div class="footer-links">
+        <a href="mailto:shreyash.kadam23@pccoepune.org">shreyash.kadam23@pccoepune.org</a>
+        <a href="https://www.linkedin.com/in/shreyash-kadam-324811313" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/shrey7517" target="_blank" rel="noopener">GitHub</a>
       </div>
     </div>
+  </footer>
 
-    <!-- Project 2 -->
-    <div class="project-card animate-right">
-      <div class="project-info">
-        <h3>Clap-Controlled Light & Fan System</h3>
-        <p>
-          An automated appliance control system using sound input. Implemented
-          signal conditioning and relay-based switching for safe and stable operation.
-        </p>
-        <div class="tech-stack">
-          Arduino · Relay Module · Signal Processing
-        </div>
-      </div>
-
-      <div class="project-media">
-        <img src="assets/images/project2.jpg" alt="Clap Controlled System">
-      </div>
-    </div>
-
-    <!-- Project 3 -->
-    <div class="project-card animate-left">
-      <div class="project-info">
-        <h3>Satellite Communication System Simulation</h3>
-        <p>
-          MATLAB-based simulation analyzing satellite communication behavior,
-          signal disturbances, and overall system performance.
-        </p>
-        <div class="tech-stack">
-          MATLAB · Simulink · Communication Systems
-        </div>
-      </div>
-
-      <div class="project-media">
-        <img src="assets/images/project3.jpg" alt="Satellite Simulation">
-      </div>
-    </div>
-
-    <!-- Project 4 -->
-    <div class="project-card animate-right">
-      <div class="project-info">
-        <h3>Dual-Mode Propulsion Quadcopter Simulation</h3>
-        <p>
-          A simulation-focused project studying quadcopter stability, propulsion
-          behavior, and control response using control-system principles.
-        </p>
-        <div class="tech-stack">
-          MATLAB · Control Systems · Simulation
-        </div>
-      </div>
-
-      <div class="project-media">
-        <img src="assets/images/drone_project.jpg" alt="Drone Project">
-      </div>
-    </div>
-
-  </section>
-
-  <!-- ================= SCROLL ANIMATION SCRIPT ================= -->
-  <script>
-    const animatedSections = document.querySelectorAll(
-      ".section-animate, .animate-left, .animate-right, .stagger"
-    );
-
-    function animateOnScroll() {
-      const triggerPoint = window.innerHeight * 0.85;
-
-      animatedSections.forEach(section => {
-        const top = section.getBoundingClientRect().top;
-        if (top < triggerPoint) {
-          section.classList.add("active");
-        }
-      });
-    }
-
-    window.addEventListener("scroll", animateOnScroll);
-    window.addEventListener("load", animateOnScroll);
-  </script>
+  <script src="assets/js/main.js"></script>
 
 </body>
 </html>

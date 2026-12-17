@@ -6,90 +6,94 @@
 
   <title>Contact | Shreyash Kadam</title>
 
-  <meta name="description" content="Contact SK – Electronics & Telecommunication Engineer. Email, phone, LinkedIn, GitHub.">
+  <meta name="description" content="Contact Shreyash Kadam – Electronics &amp; Telecommunication Engineer. Email, phone, LinkedIn, GitHub.">
 
-  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/main.css?v=1.2">
 </head>
 
 <body>
 
   <!-- ================= NAVBAR ================= -->
-  <nav class="navbar">
+  <nav class="navbar" aria-label="Primary">
     <div class="nav-container">
-      <div class="logo">SK</div>
+      <a href="index.html" class="logo">SK</a>
 
-      <div class="nav-links">
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-links" id="navLinks">
         <a href="index.html">Home</a>
         <a href="about.html">About</a>
         <a href="projects.html">Projects</a>
         <a href="why-hire-me.html">Why Hire Me</a>
         <a href="resume.html">Resume</a>
-        <a href="contact.html">Contact</a>
+        <a href="contact.html" class="active">Contact</a>
+        <a class="github-btn-mobile" href="https://github.com/shrey7517" target="_blank" rel="noopener">GitHub</a>
       </div>
 
-      <a class="github-btn" href="https://github.com/shrey7517" target="_blank">GitHub</a>
+      <a class="github-btn" href="https://github.com/shrey7517" target="_blank" rel="noopener">GitHub</a>
     </div>
   </nav>
 
-  <!-- ================= CONTACT SECTION ================= -->
-  <section class="hero section-animate" style="padding-top:4rem; text-align:center;">
+  <main>
+    <!-- ================= CONTACT SECTION ================= -->
+    <section class="hero compact section-animate" style="text-align:center; justify-content:center;">
+      <div class="hero-text stagger">
+        <span class="eyebrow">Pune, Maharashtra, India</span>
+        <h1>Get in <span>Touch</span></h1>
 
-    <div class="hero-text stagger">
-      <h1>Get in <span>Touch</span></h1>
+        <p style="margin: 0 auto;">
+          Open to Graduate Engineer Trainee / Associate Engineer roles and
+          engineering collaborations in ADAS, embedded systems, computer vision,
+          and applied AI.
+        </p>
 
-      <p>
-        Feel free to reach out to me via email, phone, or connect through my
-        professional and social platforms.
-      </p>
+        <div class="contact-grid">
+          <a href="mailto:shreyash.kadam23@pccoepune.org" class="contact-card">
+            <span class="label">Email</span>
+            <span class="val">shreyash.kadam23@pccoepune.org</span>
+          </a>
 
-      <div class="stagger" style="margin-top:2.5rem; display:flex; flex-direction:column; align-items:center; gap:1.1rem; font-weight:500; font-size:1.05rem;">
+          <a href="tel:+917517028731" class="contact-card">
+            <span class="label">Phone</span>
+            <span class="val">+91 75170 28731</span>
+          </a>
 
-       <a href="mailto:shreyashkadam777@gmail.com" class="btn secondary">
-  Email: shreyashkadam777@gmail.com
-</a>
+          <a href="https://www.linkedin.com/in/shreyash-kadam-324811313" class="contact-card" target="_blank" rel="noopener">
+            <span class="label">LinkedIn</span>
+            <span class="val">linkedin.com/in/shreyash-kadam-324811313</span>
+          </a>
 
-<a href="tel:+917517028731" class="btn secondary">
-  Phone: +91 75170 28731
-</a>
+          <a href="https://github.com/shrey7517" class="contact-card" target="_blank" rel="noopener">
+            <span class="label">GitHub</span>
+            <span class="val">github.com/shrey7517</span>
+          </a>
+        </div>
 
-<a href="https://www.linkedin.com/in/..." class="btn secondary" target="_blank">
-  LinkedIn
-</a>
+        <div class="btn-group" style="justify-content:center; margin-top:2rem;">
+          <a href="resume/Shreyash_Kadam_Resume.pdf" class="btn primary" download>
+            Download Resume (PDF)
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
 
-<a href="https://github.com/..." class="btn secondary" target="_blank">
-  GitHub
-</a>
-
-<a href="https://www.instagram.com/..." class="btn secondary" target="_blank">
-  Instagram
-</a>
-
-
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>&copy; 2026 Shreyash Kadam &bull; Pune, Maharashtra, India</span>
+      <div class="footer-links">
+        <a href="mailto:shreyash.kadam23@pccoepune.org">shreyash.kadam23@pccoepune.org</a>
+        <a href="https://www.linkedin.com/in/shreyash-kadam-324811313" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/shrey7517" target="_blank" rel="noopener">GitHub</a>
       </div>
     </div>
+  </footer>
 
-  </section>
-
-  <!-- ================= SCROLL ANIMATION SCRIPT ================= -->
-  <script>
-    const animatedSections = document.querySelectorAll(
-      ".section-animate, .animate-left, .animate-right, .stagger"
-    );
-
-    function animateOnScroll() {
-      const triggerPoint = window.innerHeight * 0.85;
-
-      animatedSections.forEach(section => {
-        const top = section.getBoundingClientRect().top;
-        if (top < triggerPoint) {
-          section.classList.add("active");
-        }
-      });
-    }
-
-    window.addEventListener("scroll", animateOnScroll);
-    window.addEventListener("load", animateOnScroll);
-  </script>
+  <script src="assets/js/main.js"></script>
 
 </body>
 </html>

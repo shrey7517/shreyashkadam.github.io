@@ -4,89 +4,121 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>About | SK</title>
+  <title>About | Shreyash Kadam</title>
 
-  <meta name="description" content="About SK – Electronics & Telecommunication Engineer with interests in embedded systems, simulation, and intelligent engineering solutions.">
+  <meta name="description" content="About Shreyash Kadam – Final-year B.Tech Electronics &amp; Telecommunication Engineering student specializing in ADAS, embedded systems, computer vision, and applied AI.">
 
-  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/main.css?v=1.2">
 </head>
 
 <body>
 
   <!-- ================= NAVBAR ================= -->
-  <nav class="navbar">
+  <nav class="navbar" aria-label="Primary">
     <div class="nav-container">
-      <div class="logo">SK</div>
+      <a href="index.html" class="logo">SK</a>
 
-      <div class="nav-links">
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-links" id="navLinks">
         <a href="index.html">Home</a>
-        <a href="about.html">About</a>
+        <a href="about.html" class="active">About</a>
         <a href="projects.html">Projects</a>
         <a href="why-hire-me.html">Why Hire Me</a>
         <a href="resume.html">Resume</a>
         <a href="contact.html">Contact</a>
+        <a class="github-btn-mobile" href="https://github.com/shrey7517" target="_blank" rel="noopener">GitHub</a>
       </div>
 
-      <a class="github-btn" href="https://github.com/shrey7517" target="_blank">GitHub</a>
+      <a class="github-btn" href="https://github.com/shrey7517" target="_blank" rel="noopener">GitHub</a>
     </div>
   </nav>
 
-  <!-- ================= ABOUT SECTION ================= -->
-  <section class="hero section-animate" style="padding-top:4rem;">
+  <main>
+    <!-- ================= ABOUT SECTION ================= -->
+    <section class="hero compact section-animate">
+      <div class="hero-text stagger">
+        <span class="eyebrow">Profile &amp; Background</span>
+        <h1>About <span>Me</span></h1>
 
-    <div class="hero-text stagger">
-      <h1>About <span>Me</span></h1>
+        <p>
+          I am a final-year Bachelor of Technology (B.Tech, 2023–2027) student in
+          Electronics &amp; Telecommunication Engineering at Pimpri Chinchwad
+          College of Engineering (PCCOE), Pune (Autonomous Institute, SPPU), with
+          a CGPA of 6.54 / 10 up to the 6th semester.
+        </p>
 
-      <p>
-        I am an Electronics and Telecommunication Engineering student with a strong
-        interest in designing intelligent systems that combine hardware,
-        simulation, and software.
-      </p>
+        <p>
+          My technical work bridges perception AI, control simulation, and
+          embedded hardware—spanning LiDAR-camera sensor fusion with YOLOv8,
+          PI-based Adaptive Cruise Control (ACC) and Automatic Emergency Braking
+          (AEB) validated in CARLA SIL, and quantized ONNX Runtime models for
+          edge and on-device deployment.
+        </p>
 
-      <p>
-        My academic journey has given me hands-on exposure to embedded systems,
-        Arduino-based prototyping, MATLAB and Simulink simulations, and early-stage
-        machine learning applications.
-      </p>
+        <p>
+          I am seeking a Graduate Engineer Trainee / Associate Engineer role in
+          ADAS, embedded systems, computer vision, or applied AI where rigorous
+          simulation meets reliable implementation.
+        </p>
+      </div>
 
-      <p>
-        Beyond technical skills, I value discipline, clarity, and calm decision-
-        making under pressure. Leadership roles have strengthened my communication
-        and teamwork abilities.
-      </p>
+      <div class="hero-img animate-right">
+        <img src="assets/images/profile.jpg" alt="Shreyash Kadam">
+      </div>
+    </section>
 
-      <p>
-        I aim to grow as a systems-oriented engineer who bridges theory and
-        implementation, contributing to impactful engineering solutions.
-      </p>
+    <!-- ================= STRUCTURED PROFILE CARDS ================= -->
+    <section class="details-section section-animate">
+      <div class="info-grid">
+        <div class="info-card">
+          <h3>Education</h3>
+          <ul>
+            <li><strong>B.Tech, Electronics &amp; Telecommunication Engineering</strong> — PCCOE, Pune (Autonomous Institute, SPPU), 2023–2027 | CGPA: 6.54 / 10 (up to 6th sem)</li>
+            <li><strong>Maharashtra HSC (2023)</strong> — G.D. Sawant Junior College, Nashik</li>
+            <li><strong>Maharashtra SSC (2021)</strong> — Shree Swaminarayan School, Nashik</li>
+          </ul>
+        </div>
+
+        <div class="info-card">
+          <h3>Leadership &amp; Involvement</h3>
+          <ul>
+            <li><strong>President</strong>, IEN-IIC PCCOE (Innovation and Entrepreneurship Cell)</li>
+            <li><strong>Innovation Ambassador</strong>, Institution&apos;s Innovation Council (2025 – Present)</li>
+            <li><strong>Participant</strong>, Smart India Hackathon (2024 – 2025) &amp; Avishkar (2024 – 2025)</li>
+            <li><strong>Participant</strong>, Model United Nations (2025)</li>
+            <li><strong>Former Member</strong>, NSS-PCCOE &amp; ISR-PCCOE (past community service; not currently active)</li>
+          </ul>
+        </div>
+
+        <div class="info-card">
+          <h3>Core Engineering Focus</h3>
+          <ul>
+            <li><strong>ADAS &amp; Control:</strong> Sensor fusion, TTC, ACC, AEB, CARLA SIL, MATLAB, Simulink, Stateflow, Simscape</li>
+            <li><strong>Edge &amp; Applied AI:</strong> PyTorch, YOLOv8, Open3D, ONNX Runtime INT8, Local LLMs (Ollama), FastAPI</li>
+            <li><strong>Embedded Systems:</strong> STM32, TinyML, ESP32-CAM, Raspberry Pi, Arduino, Embedded C</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>&copy; 2026 Shreyash Kadam &bull; Pune, Maharashtra, India</span>
+      <div class="footer-links">
+        <a href="mailto:shreyash.kadam23@pccoepune.org">shreyash.kadam23@pccoepune.org</a>
+        <a href="https://www.linkedin.com/in/shreyash-kadam-324811313" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/shrey7517" target="_blank" rel="noopener">GitHub</a>
+      </div>
     </div>
+  </footer>
 
-    <div class="hero-img animate-right">
-      <img src="assets/images/profile.jpg" alt="Shreyash Kadam">
-    </div>
-
-  </section>
-
-  <!-- ================= SCROLL ANIMATION SCRIPT ================= -->
-  <script>
-    const animatedSections = document.querySelectorAll(
-      ".section-animate, .animate-left, .animate-right, .stagger"
-    );
-
-    function animateOnScroll() {
-      const triggerPoint = window.innerHeight * 0.85;
-
-      animatedSections.forEach(section => {
-        const top = section.getBoundingClientRect().top;
-        if (top < triggerPoint) {
-          section.classList.add("active");
-        }
-      });
-    }
-
-    window.addEventListener("scroll", animateOnScroll);
-    window.addEventListener("load", animateOnScroll);
-  </script>
+  <script src="assets/js/main.js"></script>
 
 </body>
 </html>

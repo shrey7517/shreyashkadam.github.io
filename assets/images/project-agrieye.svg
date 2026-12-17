@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="AgriEye phone interface, active-perception workflow, and 5m UTM field grid">
+  <rect width="800" height="500" rx="18" fill="#f4f7f5" stroke="#d5e0d9"/>
+
+  <!-- Left: Phone Answer Card (from Fig. 5.3) -->
+  <rect x="34" y="26" width="236" height="448" rx="24" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="122" y="38" width="60" height="6" rx="3" fill="#cbd5e1"/>
+  <text x="54" y="72" fill="#14532d" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="800">AgriEye</text>
+  <text x="54" y="88" fill="#64748b" font-family="Inter, system-ui, sans-serif" font-size="9.5">Active-Perception Plant Health Check</text>
+
+  <!-- Tabs -->
+  <text x="54" y="112" fill="#15803d" font-family="Inter, system-ui, sans-serif" font-size="10.5" font-weight="700">Check</text>
+  <line x1="54" y1="117" x2="86" y2="117" stroke="#16a34a" stroke-width="2"/>
+  <text x="110" y="112" fill="#64748b" font-family="Inter, system-ui, sans-serif" font-size="10.5">Missions</text>
+  <text x="172" y="112" fill="#64748b" font-family="Inter, system-ui, sans-serif" font-size="10.5">Devices</text>
+
+  <!-- Leaf capture preview -->
+  <rect x="52" y="128" width="200" height="106" rx="10" fill="#dcfce7" stroke="#bbf7d0"/>
+  <ellipse cx="132" cy="182" rx="44" ry="22" transform="rotate(-18 132 182)" fill="#22c55e" opacity="0.85"/>
+  <ellipse cx="174" cy="176" rx="38" ry="18" transform="rotate(20 174 176)" fill="#16a34a" opacity="0.9"/>
+  <circle cx="122" cy="178" r="3" fill="#92400e"/>
+  <circle cx="136" cy="184" r="2.5" fill="#92400e"/>
+  <circle cx="148" cy="176" r="2.8" fill="#92400e"/>
+  <circle cx="170" cy="174" r="2.5" fill="#92400e"/>
+  <text x="152" y="224" text-anchor="middle" fill="#166534" font-family="Inter, system-ui, sans-serif" font-size="9.5" font-weight="600">Groundnut Leaf • Field Image</text>
+
+  <rect x="52" y="244" width="200" height="30" rx="8" fill="#16a34a"/>
+  <text x="152" y="263" text-anchor="middle" fill="#ffffff" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="700">Analyse</text>
+
+  <!-- Result Card -->
+  <rect x="52" y="286" width="200" height="162" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
+  <rect x="66" y="300" width="90" height="18" rx="9" fill="#166534"/>
+  <text x="111" y="312" text-anchor="middle" fill="#ffffff" font-family="Inter, system-ui, sans-serif" font-size="9" font-weight="700">Result confirmed</text>
+  <text x="66" y="340" fill="#0f172a" font-family="Inter, system-ui, sans-serif" font-size="20" font-weight="800">Rust</text>
+  <text x="66" y="357" fill="#475569" font-family="Inter, system-ui, sans-serif" font-size="10">Closest match: Groundnut · rust</text>
+  <text x="66" y="378" fill="#15803d" font-family="Inter, system-ui, sans-serif" font-size="10.5" font-weight="700">Confidence 97%</text>
+  <rect x="66" y="384" width="172" height="6" rx="3" fill="#e2e8f0"/>
+  <rect x="66" y="384" width="166" height="6" rx="3" fill="#16a34a"/>
+  <text x="66" y="408" fill="#334155" font-family="Inter, system-ui, sans-serif" font-size="9.5">Visible symptoms found. Confirm</text>
+  <text x="66" y="421" fill="#334155" font-family="Inter, system-ui, sans-serif" font-size="9.5">with agronomist before treatment.</text>
+  <text x="66" y="438" fill="#64748b" font-family="Inter, system-ui, sans-serif" font-size="8.5">Quality 1.00 • 10.0 ms INT8 ONNX</text>
+
+  <!-- Right Top: Active-Perception Loop & Model Compression (Figs. 3.1 & 5.2) -->
+  <rect x="294" y="26" width="472" height="214" rx="14" fill="#ffffff" stroke="#d5e0d9"/>
+  <text x="316" y="54" fill="#15803d" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="700" letter-spacing="1.4">FASTAPI CLOUD + EDGE DISTILLATION (FIG. 5.2)</text>
+
+  <!-- Boxes -->
+  <rect x="316" y="72" width="134" height="64" rx="8" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="383" y="96" text-anchor="middle" fill="#0f172a" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="700">ConvNeXt-Tiny</text>
+  <text x="383" y="112" text-anchor="middle" fill="#475569" font-family="Inter, system-ui, sans-serif" font-size="10">111.7 MB • 222.8 ms</text>
+  <text x="383" y="126" text-anchor="middle" fill="#15803d" font-family="Inter, system-ui, sans-serif" font-size="10" font-weight="600">83.0% Field Acc</text>
+
+  <text x="466" y="108" text-anchor="middle" fill="#16a34a" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="800">→</text>
+
+  <rect x="484" y="72" width="134" height="64" rx="8" fill="#dcfce7" stroke="#86efac"/>
+  <text x="551" y="96" text-anchor="middle" fill="#14532d" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="700">MobileNetV4 INT8</text>
+  <text x="551" y="112" text-anchor="middle" fill="#166534" font-family="Inter, system-ui, sans-serif" font-size="10">9.3 MB • 10.0 ms</text>
+  <text x="551" y="126" text-anchor="middle" fill="#15803d" font-family="Inter, system-ui, sans-serif" font-size="10" font-weight="700">22× Faster CPU</text>
+
+  <text x="633" y="108" text-anchor="middle" fill="#16a34a" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="800">→</text>
+
+  <rect x="650" y="72" width="96" height="64" rx="8" fill="#fffbeb" stroke="#fcd34d"/>
+  <text x="698" y="95" text-anchor="middle" fill="#92400e" font-family="Inter, system-ui, sans-serif" font-size="10.5" font-weight="700">Triage Policy</text>
+  <text x="698" y="110" text-anchor="middle" fill="#78350f" font-family="Inter, system-ui, sans-serif" font-size="9.5">Accept / Discard</text>
+  <text x="698" y="123" text-anchor="middle" fill="#78350f" font-family="Inter, system-ui, sans-serif" font-size="9.5">Re-inspect / Human</text>
+
+  <!-- Stats pills -->
+  <rect x="316" y="154" width="134" height="66" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="328" y="176" fill="#64748b" font-family="Inter, system-ui, sans-serif" font-size="9.5" font-weight="700">DATASET</text>
+  <text x="328" y="198" fill="#0f172a" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="800">29,541 imgs</text>
+  <text x="328" y="212" fill="#475569" font-family="Inter, system-ui, sans-serif" font-size="9.5">9 groups • 95 labels</text>
+
+  <rect x="464" y="154" width="134" height="66" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="476" y="176" fill="#64748b" font-family="Inter, system-ui, sans-serif" font-size="9.5" font-weight="700">CALIBRATION ECE</text>
+  <text x="476" y="198" fill="#15803d" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="800">0.134 → 0.030</text>
+  <text x="476" y="212" fill="#475569" font-family="Inter, system-ui, sans-serif" font-size="9.5">Temperature scaled</text>
+
+  <rect x="612" y="154" width="134" height="66" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="624" y="176" fill="#64748b" font-family="Inter, system-ui, sans-serif" font-size="9.5" font-weight="700">IOT INPUTS</text>
+  <text x="624" y="198" fill="#0f172a" font-family="Inter, system-ui, sans-serif" font-size="13.5" font-weight="800">UAV / ESP32 / RPi</text>
+  <text x="624" y="212" fill="#475569" font-family="Inter, system-ui, sans-serif" font-size="9.5">/v1/analyze &amp; /v1/ingest</text>
+
+  <!-- Right Bottom: 5m x 5m UTM Grid Map (Fig. 6.4) -->
+  <rect x="294" y="256" width="472" height="218" rx="14" fill="#ffffff" stroke="#d5e0d9"/>
+  <text x="316" y="284" fill="#0f172a" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="700">Inspected 5 m × 5 m UTM Grid Cells (Mission Report)</text>
+  <circle cx="590" cy="280" r="5" fill="#16a34a"/>
+  <text x="600" y="284" fill="#475569" font-family="Inter, system-ui, sans-serif" font-size="10">Healthy (3)</text>
+  <text x="660" y="284" fill="#dc2626" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="800">×</text>
+  <text x="672" y="284" fill="#475569" font-family="Inter, system-ui, sans-serif" font-size="10">Affected (4)</text>
+
+  <!-- Grid plot -->
+  <rect x="316" y="300" width="428" height="154" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <g stroke="#e2e8f0" stroke-width="1">
+    <line x1="316" y1="350" x2="744" y2="350"/>
+    <line x1="316" y1="402" x2="744" y2="402"/>
+    <line x1="423" y1="300" x2="423" y2="454"/>
+    <line x1="530" y1="300" x2="530" y2="454"/>
+    <line x1="637" y1="300" x2="637" y2="454"/>
+  </g>
+  <!-- Grid markers -->
+  <circle cx="350" cy="344" r="6" fill="#16a34a"/>
+  <rect x="466" y="338" width="12" height="12" fill="#94a3b8"/>
+  <text x="580" y="350" text-anchor="middle" fill="#dc2626" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="800">×</text>
+  <circle cx="710" cy="344" r="6" fill="#16a34a"/>
+  <circle cx="350" cy="414" r="6" fill="#16a34a"/>
+  <text x="472" y="420" text-anchor="middle" fill="#dc2626" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="800">×</text>
+  <text x="580" y="420" text-anchor="middle" fill="#dc2626" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="800">×</text>
+  <text x="710" y="420" text-anchor="middle" fill="#dc2626" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="800">×</text>
+</svg>

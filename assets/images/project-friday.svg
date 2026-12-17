@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="FRIDAY desktop standby orb interface and on-device benchmark metrics">
+  <defs>
+    <radialGradient id="orb-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.8"/>
+      <stop offset="45%" stop-color="#0ea5e9" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#0b1118" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="500" rx="18" fill="#e9eef2" stroke="#cbd5e1"/>
+
+  <!-- Left: macOS FRIDAY Window (matching Fig. 7.3) -->
+  <rect x="28" y="26" width="290" height="448" rx="14" fill="#0d131a" stroke="#1e293b" stroke-width="2"/>
+  <!-- Window Title Bar -->
+  <circle cx="48" cy="44" r="5" fill="#ef4444"/>
+  <circle cx="64" cy="44" r="5" fill="#f59e0b"/>
+  <circle cx="80" cy="44" r="5" fill="#22c55e"/>
+  <text x="173" y="48" text-anchor="middle" fill="#94a3b8" font-family="Inter, system-ui, sans-serif" font-size="10.5" font-weight="600">FRIDAY</text>
+  <line x1="28" y1="58" x2="318" y2="58" stroke="#1e293b"/>
+
+  <text x="46" y="78" fill="#e2e8f0" font-family="Inter, system-ui, sans-serif" font-size="10" font-weight="700" letter-spacing="1.5">F R I D A Y  //  C O R E</text>
+
+  <!-- Holographic Orb -->
+  <circle cx="173" cy="170" r="78" fill="url(#orb-glow)"/>
+  <circle cx="173" cy="170" r="56" fill="none" stroke="#38bdf8" stroke-width="1" stroke-dasharray="3 4" opacity="0.6"/>
+  <circle cx="173" cy="170" r="40" fill="none" stroke="#38bdf8" stroke-width="1.5" opacity="0.85"/>
+  <circle cx="173" cy="170" r="24" fill="#0ea5e9" fill-opacity="0.22" stroke="#7dd3fc" stroke-width="1.5"/>
+
+  <text x="173" y="256" text-anchor="middle" fill="#cbd5e1" font-family="Inter, system-ui, sans-serif" font-size="10.5" font-weight="700" letter-spacing="3">S T A N D B Y</text>
+  <text x="173" y="274" text-anchor="middle" fill="#64748b" font-family="Inter, system-ui, sans-serif" font-size="9">Standby — say &quot;Friday&quot; or press Talk</text>
+
+  <!-- Transcript box -->
+  <line x1="44" y1="292" x2="302" y2="292" stroke="#1e293b"/>
+  <text x="46" y="310" fill="#64748b" font-family="Inter, system-ui, sans-serif" font-size="8.5" font-weight="700" letter-spacing="1.4">TRANSCRIPT</text>
+  <text x="173" y="338" text-anchor="middle" fill="#f1f5f9" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="600">Hello. I&apos;m FRIDAY.</text>
+  <text x="173" y="356" text-anchor="middle" fill="#94a3b8" font-family="Inter, system-ui, sans-serif" font-size="9">All models run locally on this Mac.</text>
+  <text x="173" y="370" text-anchor="middle" fill="#94a3b8" font-family="Inter, system-ui, sans-serif" font-size="9">Claim Guard verifies every action.</text>
+
+  <!-- Input Bar -->
+  <rect x="44" y="400" width="258" height="34" rx="17" fill="#16202a" stroke="#283546"/>
+  <circle cx="62" cy="417" r="10" fill="#1e293b"/>
+  <text x="80" y="421" fill="#64748b" font-family="Inter, system-ui, sans-serif" font-size="10">Message FRIDAY...</text>
+  <text x="46" y="458" fill="#38bdf8" font-family="Inter, system-ui, sans-serif" font-size="8.5" font-weight="700" letter-spacing="1">● CONNECTED  ● LOCAL AI READY</text>
+
+  <!-- Right Panel: Architecture & Benchmarks -->
+  <rect x="342" y="26" width="430" height="448" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="366" y="56" fill="#0284c7" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="700" letter-spacing="1.4">APPLE M2 (8 GB) • ZERO CLOUD DEPENDENCY</text>
+  <text x="366" y="82" fill="#0f172a" font-family="Inter, system-ui, sans-serif" font-size="19" font-weight="800">On-Device Voice &amp; Grounded Action Stack</text>
+
+  <!-- Stack Rows -->
+  <rect x="366" y="102" width="382" height="46" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="380" y="122" fill="#0f172a" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="700">Speech Input &amp; Confidence Pass</text>
+  <text x="380" y="138" fill="#475569" font-family="Inter, system-ui, sans-serif" font-size="10.5">Silero VAD (800 ms) • faster-whisper (base + beam-5 small)</text>
+
+  <rect x="366" y="158" width="382" height="46" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="380" y="178" fill="#0f172a" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="700">Content File Search &amp; Decision Cache</text>
+  <text x="380" y="194" fill="#475569" font-family="Inter, system-ui, sans-serif" font-size="10.5">SQLite FTS5 + macOS Spotlight • 7.94 s → &lt;0.3 s</text>
+
+  <rect x="366" y="214" width="382" height="46" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="380" y="234" fill="#0f172a" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="700">Local LLM + Claim Guard Policy</text>
+  <text x="380" y="250" fill="#475569" font-family="Inter, system-ui, sans-serif" font-size="10.5">Ollama (Qwen3) • 217 tools • LLM calls 4 → 1 (0 cached)</text>
+
+  <rect x="366" y="270" width="382" height="46" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="380" y="290" fill="#0f172a" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="700">Speech Output &amp; Emotion Layer</text>
+  <text x="380" y="306" fill="#475569" font-family="Inter, system-ui, sans-serif" font-size="10.5">Kokoro TTS • 4-language mood • 0.61 MB FER-2013 CNN</text>
+
+  <!-- 4 Metric Cards -->
+  <rect x="366" y="334" width="184" height="58" rx="8" fill="#0f172a"/>
+  <text x="380" y="354" fill="#94a3b8" font-family="Inter, system-ui, sans-serif" font-size="9.5" font-weight="700">SEARCH LATENCY</text>
+  <text x="380" y="378" fill="#38bdf8" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="800">7.94 s → &lt;0.3 s</text>
+
+  <rect x="564" y="334" width="184" height="58" rx="8" fill="#0f172a"/>
+  <text x="578" y="354" fill="#94a3b8" font-family="Inter, system-ui, sans-serif" font-size="9.5" font-weight="700">FER-2013 CNN (INT8)</text>
+  <text x="578" y="378" fill="#f59e0b" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="800">65.7% Acc • 0.61 MB</text>
+
+  <rect x="366" y="402" width="184" height="54" rx="8" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="380" y="422" fill="#64748b" font-family="Inter, system-ui, sans-serif" font-size="9.5" font-weight="700">MACRO-F1 VS REF</text>
+  <text x="380" y="444" fill="#0f172a" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="800">0.624 vs 0.431</text>
+
+  <rect x="564" y="402" width="184" height="54" rx="8" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="578" y="422" fill="#64748b" font-family="Inter, system-ui, sans-serif" font-size="9.5" font-weight="700">VERIFIED BUILD</text>
+  <text x="578" y="444" fill="#15803d" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="800">13,156 Passing Tests</text>
+</svg>
